@@ -22,7 +22,13 @@ Konto	GeForce NOW
 
 Sprawdzony pad: PDP 049-012 (Xbox One / Series). Obsługa Xbox 360 jest w kodzie, ale nie została sprawdzona na sprzęcie.
 
-🚀 Uruchomienie
+📥 Instalacja (bez Android Studio)
+Wejdź w zakładkę Releases tego repozytorium.
+W najnowszym wydaniu, w sekcji Assets, pobierz plik .apk.
+Otwórz go na telefonie i w razie pytania zezwól na instalację z tego źródła.
+Telefon może pokazać ostrzeżenie, bo aplikacja nie pochodzi ze sklepu. Instaluj tylko plik pobrany z tego repozytorium.
+Podłącz pada przez OTG, otwórz RawPad i zezwól na dostęp do USB.
+🚀 Budowanie ze źródeł
 Otwórz projekt w Android Studio i zrób Sync.
 Włącz w telefonie debugowanie USB i kliknij Run.
 Odłącz telefon od komputera i podłącz pada przez OTG.
